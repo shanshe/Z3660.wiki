@@ -49,4 +49,4 @@ Updating releases
 
 Troubleshooting
 * Using the Serial console for debug
-
+* How to get help on Discord
