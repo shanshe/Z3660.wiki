@@ -12,6 +12,7 @@ FAN: 3 pin header for 5V fan
 An SDHC card is recommended for performance reasons. Two partitions are needed on a GPT prepped MicroSD: 
 * a small FAT32 partition for BOOT.BIN file that includes the FPGA bitstream, and ARM programs. 
 * any size exFAT partition with config file, SCSI boot file and more.  
+
 For more information, please see the [GitHub page on the SD Card](https://github.com/shanshe/Z3660/tree/main/z3660-zturn_SD_content)
 
 
