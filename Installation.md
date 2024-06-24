@@ -37,7 +37,7 @@ If you have an A4091, the pin wiring is the same: simply loop from motherboard t
 
 If you want to use networking and audio from the z3660, **you will need to modify your Amiga to have the INT6 line available to the z3660**. Please see the [known issues](https://github.com/shanshe/Z3660/wiki/Known-Issues#hardware-modification-needed-int6-to-cpu-connector) for a description of the modification.
 
-Fitting any processor card inside the 3000 necessitates removing all expansion cards and the daughterboard in order to remove the drive bay and PSU carrier to get access underneath. This is a pain, and a third party 'split drive bay' is available from [a seller on AmiBay](https://www.amibay.com/threads/amiga-3000-drive-bay-frame-split.2444489/). I have one and it makes life a lot more pleasant.
+Fitting any processor card inside the 3000 necessitates removing all expansion cards and the daughterboard in order to remove the drive bay and PSU carrier to get access underneath. This is a pain, and a third party 'split drive bay' is available from [a seller on AmiBay](https://www.amibay.com/threads/amiga-3000-drive-bay-frame-split.2444489/). I have one and it makes life a lot more pleasant, and also provides better clearance for the Ethernet connector on the z3660/zturn.
 
 ### A3000, 3000T and ReAmiga 3000 Jumpers    
 Set the same as when using an A3640:    
