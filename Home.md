@@ -34,8 +34,10 @@ Installation
 Usage
 * The Boot Screen (available on HDMI output)
 * zTop tool
-* Configration file settings
+* Configuration file settings
 * Switching CPU modes dynamically
+* Using RTG with Picasso96: screen modes & mode promotion
+* Using AHI
 
 Updating releases
 * Firmware releases
