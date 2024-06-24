@@ -17,9 +17,11 @@ The hardware, firmware and software is currently in BETA, and whilst it is incre
 * DMA gotchas
 * Issues with Amiga 3000
 
-Where to get one:
-* USA / ...?
-* EU / UK
+[How to get one](how-to-get-one)
+* Build your own
+* Buy from trusted builders:
+   * USA / ...?
+   * EU / UK
 
 
 Installation
