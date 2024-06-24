@@ -11,7 +11,7 @@ The hardware, firmware and software is currently in BETA, and whilst it is incre
 * Networking, Audio (AHI) and Video (RTG)
 * On board SCSI emulation / fast hard disk
 
-Known issues
+[Known issues](known issues)
 * Latest Beta (1.04) issues
 * Limited file system support for on-board SCSI emulation
 * DMA gotchas
