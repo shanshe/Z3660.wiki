@@ -1,12 +1,22 @@
 No matter what machine you are installing in, it is **strongly recommended** to use an Micro SD extender cable to bring your SD card out somewhere more convenient, as you **will** need to access it to update files from time to time, and back up your drive images. Long cables are known to **not** work so a 15cm extension is recommended. HDMI and Ethernet extension cables are recommended if you intend to make use of them.
 
-##Prepping the z3660 / board reference
+## Prepping the z3660 / board reference
 There are no jumpers on the 3660 itself, however there are a few headers:    
 
 J2: used for CPLD flashing     
 JP6: SCSI ACTIVITY LED IN.   3 pin.  Centre pin = +5v, outside pins = grounded when activity present    
 JP7: SCSI ACTIVITY LED OUT   3 pin.  Centre pin = +5v, outside pins = grounded when activity present.    
 FAN: 3 pin header for 5V fan    
+
+## Prepping an SD Card for the z3660
+An SDHC card is recommended for performance reasons. Two partitions are needed on a GPT prepped MicroSD: 
+* a small FAT32 partition for BOOT.BIN file that includes the FPGA bitstream, and ARM programs. 
+* any size exFAT partition with config file, SCSI boot file and more.  
+For more information, please see the [GitHub page on the SD Card](https://github.com/shanshe/Z3660/tree/main/z3660-zturn_SD_content)
+
+
+
+
 
 ## A4000 installation
 It is assumed you are comfortable taking your Amiga 4000 apart. For how-to guides, please look online. You will find it necessary to remove the drive bays, which means removing the plastic front of the Amiga to access the necessary screws.
