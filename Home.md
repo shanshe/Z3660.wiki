@@ -22,6 +22,7 @@ Specifications
 Known issues
 * Latest Beta (1.04) issues
 * Issues with Amiga 3000
+* DMA gotchas
 
 Installation
 * Getting started: what you need to know
@@ -36,8 +37,16 @@ Installation
 * Audio: AHI
 
 Usage
+* The Boot Screen (available on HDMI output)
+* zTop tool
+* Configration file settings
+* Switching CPU modes dynamically
 
 Updating releases
+* Firmware releases
+* CPLD releases
+
 
 Troubleshooting
+* Using the Serial console for debug
 
