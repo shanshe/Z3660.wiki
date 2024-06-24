@@ -2,6 +2,8 @@
 Please refer to the latest beta release notes, and known issues.
 
 ## Using with an Amiga 3000
+
+###Hardware modification needed: INT6 to CPU connector
 The zTurn uses an interrupt to signal when CPU attention is needed for either the network or audio hardware provided by the FPGA.  Despite the CPU (or emulated CPU) sitting on the same card, this needs to be passed to the motherboard as the PAULA chip acts as interrupt processor as one of her many talents, raising the appropriate IPL (Interrupt Pending Line) to the CPU.
 
 The INT6 line has been chosen for both networking and audio, and this signal is missing from the Amiga 3000 CPU connector (fast slot). This means that audio and networking will not work correctly, with network timing out and audio simply stopping.
@@ -10,7 +12,8 @@ The fix is to make a connection from the _INT6 pin on either the CPU slot or the
 
 Solder a wire to the pin on the foremost row of the KEL, 11 from the left. This is to the right of the text A2. Ensure there's no shorts. Tack the wire down with glue as appropriate. Connect to Pin 21 (top right) of U300.
 
-
+###Onboard SCSI: only working with real 68060
+The onboard SCSI at time of writing (Beta1.04) only works when a real 68060 is in use, otherwise the machine hangs.
 
 
 
