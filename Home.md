@@ -27,6 +27,7 @@ Installation
 * Getting started: what you need to know
 * Hardware in Amiga 4000
 * Hardware in Amiga 3000
+* Known good (and bad) extenders for SD, HDMI, Network ports
 * CPU support in the OS
 * Graphics: RTG with Picasso96
 * Networking
