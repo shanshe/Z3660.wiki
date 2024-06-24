@@ -5,24 +5,24 @@ Z3660 is an Amiga 4000 CPU accelerator board based on the [A3660](https://www.re
 Where to get one:
 
 Specifications
-*Requirements
-*CPU support
-*Networking, Audio (AHI) and Video (RTG)
-*On board SCSI emulation / fast hard disk
+* Requirements
+* CPU support
+* Networking, Audio (AHI) and Video (RTG)
+* On board SCSI emulation / fast hard disk
 
 Known issues
-*Latest Beta (1.04) issues
-*Issues with Amiga 3000
+* Latest Beta (1.04) issues
+* Issues with Amiga 3000
 
 Installation
--Hardware in Amiga 4000
--Hardware in Amiga 3000
--CPU support in the OS
--Graphics: RTG with Picasso96
--Networking
+* Hardware in Amiga 4000
+* Hardware in Amiga 3000
+* CPU support in the OS
+* Graphics: RTG with Picasso96
+* Networking
    - Configuring RoadShow
    - (OTHERS)
--Audio: AHI
+* Audio: AHI
 
 Usage
 
