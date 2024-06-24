@@ -9,19 +9,23 @@ JP7: SCSI ACTIVITY LED OUT   3 pin.  Centre pin = +5v, outside pins = grounded w
 FAN: 3 pin header for 5V fan
 
 ## A4000 installation
-It is assumed you are comfortable taking your Amiga 4000 apart. For how-to guides, please look online. You will find it necessary to remove the drive bays, which means removing the front of the Amiga to access the necessary screws.
+It is assumed you are comfortable taking your Amiga 4000 apart. For how-to guides, please look online. You will find it necessary to remove the drive bays, which means removing the plastic front of the Amiga to access the necessary screws.
 
 ### A4000 + 4000T Jumpers
 The card provides its own clock signal, so your motherboard jumpers should be set to EXT:
 J100: set to pins 2-3 (external)
 J104: set to pins 2-3 (external)
 
-### SCSI activity light
+### A4000 SCSI activity light
 Connect the 3 pin header from your case front to JP7. Orientation is irrelevant, it works both ways.
-If you want to also have IDE activity shown on your case LED, connect 3 pins between the motherboard HDD led connection and JP6. (Note: only the centre pin and one outside pin are needed, you do not need a 3 way connector)
+If you want to also have IDE activity shown on your case LED, connect 3 pins between the motherboard HDD led connection and JP6. (Note: only the centre pin and one outside pin are needed, you do not need a 3 way connector).  
+If you have an A4091, the pin wiring is the same: simply loop from motherboard to A4091 to Z3660 to case LED.
 
 
 ## A3000 installation
+
+If you want to use networking and audio from the z3660, **you will need to modify your Amiga to have the INT6 line available to the z3660**. Please see the [known issues](https://github.com/shanshe/Z3660/wiki/Known-Issues#hardware-modification-needed-int6-to-cpu-connector) for a description of the modification.
+
 Fitting any processor card inside the 3000 necessitates removing all expansion cards and the daughterboard in order to remove the drive bay and PSU carrier to get access underneath. This is a pain, and a third party 'split drive bay' is available from [a seller on AmiBay](https://www.amibay.com/threads/amiga-3000-drive-bay-frame-split.2444489/). I have one and it makes life a lot more pleasant.
 
 ### A3000, 3000T and ReAmiga 3000 Jumpers
@@ -36,6 +40,13 @@ J151 (ROM SPEED): 1-2 (25M)
 J152 (ROM SPEED): 1-2 (25M)
 J851 (CPU SPEED): 2-3 (25M)
 
+### A3000 SCSI light
+The HD activity light is wired differently to the A4000. The SCSI LED is active low (same as for the 4000), and is the central pin of the connector to the LED daughter board. Remove the central dupont connector from the plug, and connect this to the leftmost pin of J107 on the z3660 using a dupont jumper wire. I'd recommend taping this to avoid it coming loose.
+
+### A3000 sd, network and HDMI extensions
+Fit the SD extender before fitting the z3660, and ensure it remains fully seated once the z3660 is fitted. Route it next to the drive bay and then pass through the floppy slot when refitting the case top.
+Network: there is a route beneath the daughter card at the back that works and allows you to bring up to a spare zorro slot. The daughter card needs to be out. You can route underneath the drive bay completely
+HDMI: Flat cable recommended! Route from the z3660 to the back, up through the rear drive bay slot then over the daughter card.
 
 
 
