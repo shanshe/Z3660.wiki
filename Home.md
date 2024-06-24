@@ -24,6 +24,7 @@ Known issues
 * Issues with Amiga 3000
 
 Installation
+* Getting started: what you need to know
 * Hardware in Amiga 4000
 * Hardware in Amiga 3000
 * CPU support in the OS
