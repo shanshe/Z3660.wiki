@@ -1,6 +1,6 @@
 # Z3660 by sHaNsHe (Double H Tech)
 
-Z3660 is an Amiga 4000 CPU accelerator board designed by sHaNsHe, which is based on the [A3660](https://www.reamiga.info/?page_id=55) and optionally uses the [Z-turn FPGA board](https://www.myirtech.com/list.asp?id=502). It also works on the Amiga 3000 with some known issues. It is currently in BETA, and whilst it is incredibly capable you will find things that need addressing. There is an [active discord server](https://discord.gg/ua4u6SzyHf) which is the best place to ask questions and get support after working through this Wiki!
+Z3660 is an Amiga 4000 CPU accelerator board designed by sHaNsHe, which is based on the [A3660](https://www.reamiga.info/?page_id=55) and optionally uses the [Z-turn FPGA board](https://www.myirtech.com/list.asp?id=502) - but as the zTurn is needed to provide local RAM, RTG, Networking, AHI Audio, SCSI emulation and CPU emulation via onboard ARM, it is **_strongly recommended_**. It also works on the Amiga 3000 with some known issues. It is currently in BETA, and whilst it is incredibly capable you will find things that need addressing. There is an [active discord server](https://discord.gg/ua4u6SzyHf) which is the best place to ask questions and get support after working through this Wiki!
 
 Specifications
 * Overview
