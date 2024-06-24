@@ -11,8 +11,9 @@ Specifications
 
 Known issues
 * Latest Beta (1.04) issues
-* Issues with Amiga 3000
+* Limited file system support for on-board SCSI emulation
 * DMA gotchas
+* Issues with Amiga 3000
 
 Where to get one:
 * USA / ...?
@@ -24,6 +25,7 @@ Installation
 * Hardware in Amiga 4000
 * Hardware in Amiga 3000
 * Known good (and bad) extenders for SD, HDMI, Network ports
+* SCSI emulation / Disk images on SD card
 * CPU support in the OS
 * Graphics: RTG with Picasso96
 * Networking
