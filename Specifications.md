@@ -1,9 +1,9 @@
-# Overview
+## Overview
 
-# Requirements
+## Requirements
 
-# CPU Support
+## CPU Support
 
-# Networking, Audio (AHI) and Video (RTG)
+## Networking, Audio (AHI) and Video (RTG)
 
-# On board SCSI emulation / fast hard disk
+## On board SCSI emulation / fast hard disk
