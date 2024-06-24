@@ -4,7 +4,7 @@ Z3660 is an Amiga 4000 CPU accelerator board designed by sHaNsHe, which is based
 
 The hardware, firmware and software is currently in BETA, and whilst it is incredibly capable you will find things that need addressing. There is an [active discord server](https://discord.gg/ua4u6SzyHf) which is the best place to ask questions and get support after working through this Wiki!
 
-Specifications
+[Specifications](specifications)
 * Overview
 * Requirements
 * CPU support
