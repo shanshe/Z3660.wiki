@@ -44,8 +44,8 @@ J851 (CPU SPEED): 2-3 (25M)
 The HD activity light is wired differently to the A4000. The SCSI LED is active low (same as for the 4000), and is the central pin of the connector to the LED daughter board. Remove the central dupont connector from the plug, and connect this to the leftmost pin of J107 on the z3660 using a dupont jumper wire. I'd recommend taping this to avoid it coming loose.
 
 ### A3000 sd, network and HDMI extensions
-Fit the SD extender before fitting the z3660, and ensure it remains fully seated once the z3660 is fitted. Route it next to the drive bay and then pass through the floppy slot when refitting the case top.
-Network: there is a route beneath the daughter card at the back that works and allows you to bring up to a spare zorro slot. The daughter card needs to be out. You can route underneath the drive bay completely
+Fit the SD extender before fitting the z3660, and ensure it remains fully seated once the z3660 is fitted. Route it next to the drive bay and then pass through the floppy slot when refitting the case top.   
+Network: there is a route beneath the daughter card at the back that works and allows you to bring up to a spare zorro slot. The daughter card needs to be out. You can route underneath the drive bay completely    
 HDMI: Flat cable recommended! Route from the z3660 to the back, up through the rear drive bay slot then over the daughter card.
 
 
