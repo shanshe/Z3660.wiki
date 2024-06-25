@@ -1,3 +1,5 @@
+Installing your z3660 consists of preparation, hardware installation, and software installation. As with all projects, don't rush and allow yourself more time than you think it'll take!
+
 No matter what machine you are installing in, it is **strongly recommended** to use an Micro SD extender cable to bring your SD card out somewhere more convenient, as you **will** need to access it to update files from time to time, and back up your drive images. Long cables are known to **not** work so a 15cm extension is recommended. HDMI and Ethernet extension cables are recommended if you intend to make use of them.
 
 ## Prepping the z3660 / board reference
@@ -20,7 +22,7 @@ For more information, please see the [GitHub page on the SD Card](https://github
 
 
 ## A4000 installation
-It is assumed you are comfortable taking your Amiga 4000 apart. For how-to guides, please look online. You will find it necessary to remove the drive bays, which means removing the plastic front of the Amiga to access the necessary screws.
+It is assumed you are comfortable taking your Amiga 4000 apart. For disassembly guides, please look online. You will find it necessary to remove the drive bays, which means removing the plastic front of the Amiga to access the necessary screws.
 
 ### A4000 + 4000T Jumpers
 The card provides its own clock signal, so your motherboard jumpers should be set to EXT:    
@@ -35,7 +37,7 @@ If you have an A4091, the pin wiring is the same: simply loop from motherboard t
 
 ## A3000 installation
 
-If you want to use networking and audio from the z3660, **you will need to modify your Amiga to have the INT6 line available to the z3660**. Please see the [known issues](https://github.com/shanshe/Z3660/wiki/Known-Issues#hardware-modification-needed-int6-to-cpu-connector) for a description of the modification.
+If you want to use networking and audio from the z3660, **you will need to modify your Amiga to have the INT6 line available to the z3660**. Please see the [known issues page](https://github.com/shanshe/Z3660/wiki/Known-Issues#hardware-modification-needed-int6-to-cpu-connector) for a description of the modification.
 
 Fitting any processor card inside the 3000 necessitates removing all expansion cards and the daughterboard in order to remove the drive bay and PSU carrier to get access underneath. This is a pain, and a third party 'split drive bay' is available from [a seller on AmiBay](https://www.amibay.com/threads/amiga-3000-drive-bay-frame-split.2444489/). I have one and it makes life a lot more pleasant, and also provides better clearance for the Ethernet connector on the z3660/zturn.
 
@@ -52,13 +54,10 @@ J152 (ROM SPEED): 1-2 (25M)
 J851 (CPU SPEED): 2-3 (25M)    
 
 ### A3000 SCSI light
-The HD activity light is wired differently to the A4000. The SCSI LED is active low (same as for the 4000), and is the central pin of the connector to the LED daughter board. Remove the central dupont connector from the plug, and connect this to the leftmost pin of J107 on the z3660 using a dupont jumper wire. I'd recommend taping this to avoid it coming loose.
+The HD activity light on the A3000 is wired differently to the A4000. The SCSI LED is active low (same as for the 4000), and the signal is the central pin of the connector to the LED daughter board. Remove the central dupont connector from the plug, and connect this to the leftmost pin of J107 on the z3660 using a dupont jumper wire. I'd recommend taping this to avoid it coming loose.
 
 ### A3000 sd, network and HDMI extensions
-Fit the SD extender before fitting the z3660, and ensure it remains fully seated once the z3660 is fitted. Route it next to the drive bay and then pass through the floppy slot when refitting the case top.   
+Fit the SD extender before fitting the z3660, and ensure it remains fully seated once the z3660 is fitted as it is very close to the daughter board. Route it next to the drive bay and then pass through the floppy slot when refitting the case top. Note that long SD extenders do not work, a 15-20cm extender is recommended.    
 Network: there is a route beneath the daughter card at the back that works and allows you to bring up to a spare zorro slot. The daughter card needs to be out. You can route underneath the drive bay completely    
-HDMI: Flat cable recommended! Route from the z3660 to the back, up through the rear drive bay slot then over the daughter card.
-
-
-
+HDMI: Flat cable recommended! Route from the z3660 to the back, up through the rear drive bay slot then over the daughter card.    
 
