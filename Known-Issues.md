@@ -13,9 +13,11 @@ The fix is to make a connection from the _INT6 pin on either the CPU slot or the
 Solder a wire to the pin on the foremost row of the KEL, 11 from the left. This is to the right of the text A2. Ensure there's no shorts. Tack the wire down with glue as appropriate. Connect to Pin 21 (top right) of U300.
 
 ### Onboard SCSI: only working with real 68060
-The onboard SCSI at time of writing (Beta1.04) only works when a real 68060 is in use, otherwise the machine hangs.
+The onboard SCSI at time of writing (1.03 beta 4) only works when a real 68060 is in use, otherwise the machine hangs.
 
-
+## Emulated CPU options issues
+* JIT emulation is not 100% perfect and sometimes crashes. If you see the machine being occasionally non-responsive to mouse movement, there is likely an address violation happening in the emulator and this is precursor to a crash.
+* EMU68 now only supports 64 bit processors, and the ARM core on the zTurn is 32 bit so unfortunately this is not an option
 
 ## Long SD card extenders
 SD Card extenders longer than around 20cm do not seem to work with the Micro SD card slot on the zTurn FGPA. 15cm Extenders are known to work.
