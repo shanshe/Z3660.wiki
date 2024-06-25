@@ -10,15 +10,19 @@ JP6: SCSI ACTIVITY LED IN.   3 pin.  Centre pin = +5v, outside pins = grounded w
 JP7: SCSI ACTIVITY LED OUT   3 pin.  Centre pin = +5v, outside pins = grounded when activity present.    
 FAN: 3 pin header for 5V fan    
 
+Fit the FPGA, ensuring all pins are properly aligned. Optionally, fit your 68060 and cooler. If using in the A3000, a slimline cooler is needed (such as the ADDA AP0512LX-J90, a 12V rated fan). For a 4000, people have reported success with [this cooler](https://www.newark.com/wakefield-thermal/hsf-48-19-b-f/heat-sink-fan-1-41deg-c-w-5-9cfm/dp/58AC8228?ost=hsf-48-19-b-f)
+
 ## Prepping an SD Card for the z3660
 An SDHC card is recommended for performance reasons. Two partitions are needed on a GPT prepped MicroSD: 
-* a small FAT32 partition for BOOT.BIN file that includes the FPGA bitstream, and ARM programs. 
+* a small FAT32 partition for BOOT.BIN file that includes the FPGA bitstream, and ARM programs. As these only total around 15MB, a partition of 100MB or so is fine.
 * any size exFAT partition with config file, SCSI boot file and more.  
 
 For more information, please see the [GitHub page on the SD Card](https://github.com/shanshe/Z3660/tree/main/z3660-zturn_SD_content)
 
-
-
+## Recommended port extensions (SD, network and HDMI)
+Micro SD extender: The zTurn FPGA does not seem to support Micro SD extenders over a certain length.  15cm extenders are known to be fine, [such as this one](https://shop.pimoroni.com/products/microsd-extension-cable?variant=40282088970), 50cm are known to not work.       
+Network extender: no incompatibilities have been found    
+HDMI extender: no incompatibilities have been found. For routing purposes, a flat cable may be better suited to some installations (eg 3000 desktop).    
 
 
 ## A4000 installation
@@ -56,7 +60,7 @@ J851 (CPU SPEED): 2-3 (25M)
 ### A3000 SCSI light
 The HD activity light on the A3000 is wired differently to the A4000. The SCSI LED is active low (same as for the 4000), and the signal is the central pin of the connector to the LED daughter board. Remove the central dupont connector from the plug, and connect this to the leftmost pin of J107 on the z3660 using a dupont jumper wire. I'd recommend taping this to avoid it coming loose.
 
-### A3000 sd, network and HDMI extensions
+### A3000 SD, network and HDMI extensions
 Fit the SD extender before fitting the z3660, and ensure it remains fully seated once the z3660 is fitted as it is very close to the daughter board. Route it next to the drive bay and then pass through the floppy slot when refitting the case top. Note that long SD extenders do not work, a 15-20cm extender is recommended.    
 Network: there is a route beneath the daughter card at the back that works and allows you to bring up to a spare zorro slot. The daughter card needs to be out. You can route underneath the drive bay completely    
 HDMI: Flat cable recommended! Route from the z3660 to the back, up through the rear drive bay slot then over the daughter card.    
