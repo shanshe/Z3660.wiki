@@ -20,28 +20,25 @@ An SDHC card is recommended for performance reasons. Two partitions are needed o
 For further information, please see the [GitHub page on the SD Card](https://github.com/shanshe/Z3660/tree/main/z3660-zturn_SD_content)
 
 ## Hard File support
-Your z3660 with zTurn supports hard disk files. These should be full RDB mode files, prepped and partitioned in WinUAE or other tool with HDToolBox.
-![image](https://github.com/shanshe/Z3660/assets/78764058/5be8321e-e372-4136-a151-0fb05bf3363d)
+Your z3660 with zTurn supports hard disk files. These should be full RDB mode files, prepped and partitioned in WinUAE or other tool with HDToolBox.   
+
+![image](https://github.com/shanshe/Z3660/assets/78764058/5be8321e-e372-4136-a151-0fb05bf3363d)   
+
 Only FFS and PFS3 formatted partitions are currently supported. Others will simply not be visible.
 
 ## Configuring your z3660
 Configuration files control your z3660. There are two sources of configuration, listed in order of application:
 * z3660cfg.txt
 * files in the ENV folder: filename is the name of the configuration item, file content is the setting
+
 For clarity, **files in the ENV folder override settings in z3660cfg.txt**.   
-The settings themselves are documented in the [configuration file itself](https://github.com/shanshe/Z3660/blob/main/z3660-zturn_SD_content/DATA%20Second%20Partition%20(exFat)/z3660cfg.txt).  The format is KEYWORK VALUE, no = or similar.
+The settings themselves are documented in the [configuration file itself](https://github.com/shanshe/Z3660/blob/main/z3660-zturn_SD_content/DATA%20Second%20Partition%20(exFat)/z3660cfg.txt).  The format is KEYWORD VALUE, no = or similar.   
 
 The most important things to check are:
 * bootmode UAEJIT, MUSASHI, UAE or CPU
 * SCSIBOOT YES or NO
 * SCSI0 <name of hard disk file>  (repeat for SCSI1 through 6)
-
-
-
-
-
-
-
+* KICKSTART <kickstart file>  (if not present, motherboard ROMs will be used)
 
 ## Recommended port extensions (SD, network and HDMI)
 Micro SD extender: The zTurn FPGA does not seem to support Micro SD extenders over a certain length.  15cm extenders are known to be fine, [such as this one](https://shop.pimoroni.com/products/microsd-extension-cable?variant=40282088970), 50cm are known to not work.       
