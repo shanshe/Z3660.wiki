@@ -22,3 +22,19 @@ The onboard SCSI at time of writing (1.03 beta 4) only works when a real 68060 i
 ## Long SD card extenders
 SD Card extenders longer than around 20cm do not seem to work with the Micro SD card slot on the zTurn FGPA. 15cm Extenders are known to work.
 On the 3000, the SD card is very close to the daughterboard, and either the whole card or zTurn needs to be removed to fit the extender. The simplest route to allow external access is via the leftmost floppy drive hole.
+
+## HDMI Screen modes with Picasso96 being recognised as 1280x720 by monitors?
+The driver and FPGA only support certain resolutions, please stick with the following ones:
+* 640 x 400
+* 640 x 480
+* 640 x 512
+* 720 x 480
+* 720 x 576
+* 800 x 600
+* 1024 x 768
+* 1280 x 720
+* 1280 x 1024
+* 1600 x 1200
+* 1920 x 1080
+* 2560 x 1440
+A monitor file is being created to support these and avoid the need to create them in P96prefs
