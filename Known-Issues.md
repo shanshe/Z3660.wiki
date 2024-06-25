@@ -37,4 +37,5 @@ The driver and FPGA only support certain resolutions, please stick with the foll
 * 1600 x 1200
 * 1920 x 1080
 * 2560 x 1440
-A monitor file is being created to support these and avoid the need to create them in P96prefs
+
+A monitor file has been created and will be provided hopefully with the next beta.
