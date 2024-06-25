@@ -27,12 +27,15 @@ This wiki is of course under constant development - please do submit your feedba
    * EU / UK
 
 
-[Installation](installation)
+[Installation: Hardware](installation-hardware)
 * Getting started: what you need to know
 * Hardware in Amiga 4000
 * Hardware in Amiga 3000
 * Known good (and bad) extenders for SD, HDMI, Network ports
 * SCSI emulation / Disk images on SD card
+
+
+[Installation: Software](installation-software)
 * CPU support in the OS
 * Graphics: RTG with Picasso96
 * Networking
