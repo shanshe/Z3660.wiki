@@ -1,8 +1,31 @@
-## Overview
+The z3660 is a high performance accelerator card for Amiga 4000 and 3000 models. 
+
+## Feature Overview
+* 68060 CPU support
+* zTurn FPGA support, which adds:
+   * 128MB of DMA-compatible local CPU RAM
+   * 256MB of fast RAM (non-DMA compatible)
+   * Fast CPU emulation on ARM core
+   * 16 bit RTG graphics card
+   * 16 bit AHI audio
+   * Ethernet networking
+   * SCSI emulation with hard file support
+   * Kickstart loaded from SD
+   * Flexible configuration
+   * Ability to select between real CPU and emulation via reset, or configuration files
+* ZTop software that enables configuration changes from Amiga (with zTurn)
+* zTurn Online update via early boot menu
+* Open hardware released under GPL3 licence
 
 ## Requirements
+* An A4000, 4000T, 3000 or 3000T.
+* 68060 and/or zTurn FPGA  model MYS-7Z020-V2 from [mouser](https://www.mouser.com/c/?q=MYS-7Z020-V2-0E1D-766-C-S)
+* Recommended: Kickstart 3.2.2
 
 ## CPU Support
+* Z3660 supports both a physical 68060 and emulated 68040 CPUs. Physical 68040s are not supported.
+* For 100MHz operation of a physical CPU, a rev 6 68060 with the latest mask is recommended, along with cooling.
+* Multiple emulated options: UAE-sourced JIT, UAE-sourced non-JIT, and MUSASHI emulators.  (Emu68 not available as the zTurn arm core is only 32 bit, and Emu68 requires a 64 bit processor)
 
 ## Networking, Audio (AHI) and Video (RTG)
 
