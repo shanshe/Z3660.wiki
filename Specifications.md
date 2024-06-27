@@ -34,14 +34,18 @@ The z3660 is a high performance accelerator card for Amiga 4000 and 3000 models.
 * **Requires INT6 modification to work in Amiga 3000**
 
 ## Audio (AHI and MHI) 
-* 
+* AHI driver providing X bit audio across Y channels
+* MHI driver providing MPEG decoding for use by AmigaAMP and other players 
 
-##Video (RTG)
+## Video (RTG)
 * HDMI output in up to 16-bit colour depth, with resolutions up to 2560x1440
 * Accelerated functions where possible
 * P96 driver provided along with monitor settings file and (coming soon) an installer script
 * Does **not** require any modifications in order to work in A3000
 
-
-
 ## On board SCSI emulation / fast hard disk
+* Hard file mapped to SCSI disk
+* Full RDB mode within the hard file
+* Support for up to 6 disks
+* Speeds of >15MB/second
+* Supports PFS3 and FFS, with further support being planned
