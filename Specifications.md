@@ -27,6 +27,21 @@ The z3660 is a high performance accelerator card for Amiga 4000 and 3000 models.
 * For 100MHz operation of a physical CPU, a rev 6 68060 with the latest mask is recommended, along with cooling.
 * Multiple emulated options: UAE-sourced JIT, UAE-sourced non-JIT, and MUSASHI emulators.  (Emu68 not available as the zTurn arm core is only 32 bit, and Emu68 requires a 64 bit processor)
 
-## Networking, Audio (AHI) and Video (RTG)
+## Networking with zTurn
+* 100MB Ethernet networking supported
+* Available in zTurn Early Boot up for direct update of firmware: follow on screen instructions from HDMI
+* SANA-II compatible driver.  (Supported by all TCP/IP stacks)
+* **Requires INT6 modification to work in Amiga 3000**
+
+## Audio (AHI and MHI) 
+* 
+
+##Video (RTG)
+* HDMI output in up to 16-bit colour depth, with resolutions up to 2560x1440
+* Accelerated functions where possible
+* P96 driver provided along with monitor settings file and (coming soon) an installer script
+* Does **not** require any modifications in order to work in A3000
+
+
 
 ## On board SCSI emulation / fast hard disk
