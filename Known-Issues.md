@@ -23,6 +23,10 @@ The onboard SCSI at time of writing (1.03 beta 4) only works when a real 68060 i
 SD Card extenders longer than around 20cm do not seem to work with the Micro SD card slot on the zTurn FGPA. 15cm Extenders are known to work.
 On the 3000, the SD card is very close to the daughterboard, and either the whole card or zTurn needs to be removed to fit the extender. The simplest route to allow external access is via the leftmost floppy drive hole.
 
+
+## I have two z3660s on my network and neither works!
+The MAC address for the z3660 is hard coded in the driver, and can be overwritten using the environment variable Z3660_MAC (on the Amiga, not the SD card).  Please change the driver MAC address of one of your z3660s!
+
 ## HDMI Screen modes with Picasso96 being recognised as 1280x720 by monitors?
 The driver and FPGA only support certain resolutions, please stick with the following ones:
 * 640 x 400
