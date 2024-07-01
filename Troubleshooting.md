@@ -12,6 +12,10 @@ This is beta software, and as such you should not expect perfection: indeed, you
 * zturn only: mismatch between boot.bin and z3660_scsi.device.  Please check file sizes and dates, and retry writing. When removing your SD card, EJECT it via software before removing the card physically.
 * A3000 + zTurn + Software CPU only: remove any SCSI devices from your SCSI chain
 
+# My partitions aren't working
+* Is your [hardfile set to be RDB mode](https://github.com/shanshe/Z3660/wiki/Installation%E2%80%90Hardware#hard-file-support)?
+* Are you [using FFS or PFS3 alone for partitions](https://github.com/shanshe/Z3660/wiki/Installation%E2%80%90Hardware#hard-file-support)?
+
 # Crash on booting workbench
 * Check your drivers files are all matching your beta release version
 
