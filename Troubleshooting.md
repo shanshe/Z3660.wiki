@@ -26,5 +26,8 @@ This is beta software, and as such you should not expect perfection: indeed, you
 # I have an A3000 and... (x doesn't work)
 * Check the [known issues with A3000](https://github.com/shanshe/Z3660/wiki/Known-Issues#using-with-an-amiga-3000).
 
+# z3660 Serial port for debugging
+TBD
+
 # Other issues
 * Please get in [contact via discord!](https://discord.gg/ua4u6SzyHf)
