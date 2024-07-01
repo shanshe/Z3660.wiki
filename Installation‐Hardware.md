@@ -5,10 +5,10 @@ No matter what machine you are installing in, it is **strongly recommended** to 
 ## Prepping the z3660 / board reference
 There are no jumpers on the 3660 itself, however there are a few headers:    
 
-J2: used for CPLD flashing     
-JP6: SCSI ACTIVITY LED IN.   3 pin.  Centre pin = +5v, outside pins = grounded when activity present    
-JP7: SCSI ACTIVITY LED OUT   3 pin.  Centre pin = +5v, outside pins = grounded when activity present.    
-FAN: 3 pin header for 5V fan    
+* J2: used for CPLD flashing     
+* JP6: SCSI ACTIVITY LED IN.   3 pin.  Centre pin = +5v, outside pins = grounded when activity present    
+* JP7: SCSI ACTIVITY LED OUT   3 pin.  Centre pin = +5v, outside pins = grounded when activity present.    
+* FAN: 3 pin header for 5V fan    
 
 Fit the FPGA, ensuring all pins are properly aligned. Optionally, fit your 68060 and cooler. If using in the A3000, a slimline cooler is needed (such as the ADDA AP0512LX-J90, a 12V rated fan). For a 4000, people have reported success with [this cooler](https://www.newark.com/wakefield-thermal/hsf-48-19-b-f/heat-sink-fan-1-41deg-c-w-5-9cfm/dp/58AC8228?ost=hsf-48-19-b-f)
 
@@ -17,22 +17,23 @@ An SDHC card is recommended for performance reasons. Two partitions are needed o
 * a small FAT32 partition for BOOT.BIN file that includes the FPGA bitstream, and ARM programs. As these only total around 15MB, a partition of 100MB or so is fine.
 * any size exFAT partition with config file, SCSI boot file and more - see [this GitHub directory](https://github.com/shanshe/Z3660/tree/9ce7097bebebc0ff3c5bc65b6aeabc4cfd44d1d3/z3660-zturn_SD_content/DATA%20Second%20Partition%20(exFat)).  
 
-For further information, please see the [GitHub page on the SD Card](https://github.com/shanshe/Z3660/tree/main/z3660-zturn_SD_content)
+For further information, please see the [GitHub page covering the SD Card prep and contents](https://github.com/shanshe/Z3660/tree/main/z3660-zturn_SD_content)
 
 ## Hard File support
-Your z3660 with zTurn supports hard disk files. These should be full RDB mode files, prepped and partitioned in WinUAE or other tool with HDToolBox.   
+Your z3660 with zTurn supports hard disk files, which are simply a raw file that contains the equivalent of a hard disk's sectors. These files should be full RDB mode files, not single partition files, prepped and partitioned in WinUAE or other tool with HDToolBox.  ** Ensure you have the 'full RDB mode' checkbox enabled if setting up in WinUAE **    
 
 ![image](https://github.com/shanshe/Z3660/assets/78764058/5be8321e-e372-4136-a151-0fb05bf3363d)   
 
 Only FFS and PFS3 formatted partitions are currently supported. Others will simply not be visible.
 
 ## Configuring your z3660
-Configuration files control your z3660. There are two sources of configuration, listed in order of application:
+Configuration files control your z3660, there are no physical jumpers.   
+There are two sources of configuration, listed in order of application:
 * z3660cfg.txt
 * files in the ENV folder: filename is the name of the configuration item, file content is the setting
 
 For clarity, **files in the ENV folder override settings in z3660cfg.txt**.   
-The settings themselves are documented in the [configuration file itself](https://github.com/shanshe/Z3660/blob/main/z3660-zturn_SD_content/DATA%20Second%20Partition%20(exFat)/z3660cfg.txt).  The format is KEYWORD VALUE, no = or similar.   
+The settings themselves are documented in the [configuration file itself](https://github.com/shanshe/Z3660/blob/main/z3660-zturn_SD_content/DATA%20Second%20Partition%20(exFat)/z3660cfg.txt).  The format is KEYWORD VALUE, with no need for an '=' or similar.   
 
 The most important things to check are:
 * bootmode UAEJIT, MUSASHI, UAE or CPU
@@ -51,8 +52,8 @@ It is assumed you are comfortable taking your Amiga 4000 apart. For disassembly 
 
 ### A4000 + 4000T Jumpers
 The card provides its own clock signal, so your motherboard jumpers should be set to EXT:    
-J100: set to pins 2-3 (external)    
-J104: set to pins 2-3 (external)    
+* J100: set to pins 2-3 (external)    
+* J104: set to pins 2-3 (external)    
 
 ### A4000 SCSI activity light
 Connect the 3 pin header from your case front to JP7. Orientation is irrelevant, it works both ways.
@@ -68,15 +69,15 @@ Fitting any processor card inside the 3000 necessitates removing all expansion c
 
 ### A3000, 3000T and ReAmiga 3000 Jumpers    
 Set the same as when using an A3640:    
-100 (QUADCLK): 3-4 (EXT)    
-J102 (BRDCLK) : 2-3 (INT)    
-J103 (FPU)    : 1-2 (DISABLED)    
-J104 (CPUCLK) : 2-3 (EXT)    
+* 100 (QUADCLK): 3-4 (EXT)    
+* J102 (BRDCLK) : 2-3 (INT)    
+* J103 (FPU)    : 1-2 (DISABLED)    
+* J104 (CPUCLK) : 2-3 (EXT)    
 
 If you have a 16MHz machine, you should change jumpers for 25MHz operation:     
-J151 (ROM SPEED): 1-2 (25M)    
-J152 (ROM SPEED): 1-2 (25M)    
-J851 (CPU SPEED): 2-3 (25M)    
+* J151 (ROM SPEED): 1-2 (25M)    
+* J152 (ROM SPEED): 1-2 (25M)    
+* J851 (CPU SPEED): 2-3 (25M)    
 
 ### A3000 SCSI light
 The HD activity light on the A3000 is wired differently to the A4000. The SCSI LED is active low (same as for the 4000), and the signal is the central pin of the connector to the LED daughter board. Remove the central dupont connector from the plug, and connect this to the leftmost pin of J107 on the z3660 using a dupont jumper wire. I'd recommend taping this to avoid it coming loose.
