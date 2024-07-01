@@ -43,7 +43,7 @@ This wiki is of course under constant development - please do submit your feedba
    - (OTHERS)
 * Audio: AHI
 
-Usage
+[Usage](https://github.com/shanshe/Z3660/wiki/Using-your-z3660)
 * The Boot Screen (available on HDMI output)
 * zTop tool
 * Configuration file settings
@@ -51,11 +51,11 @@ Usage
 * Using RTG with Picasso96: screen modes & mode promotion
 * Using AHI
 
-Updating releases
+[Updating releases](https://github.com/shanshe/Z3660/wiki/Updating-your-z3660)
 * Firmware releases
 * CPLD releases
 
 
-Troubleshooting
+[Troubleshooting](https://github.com/shanshe/Z3660/wiki/Troubleshooting)
 * Using the Serial console for debug
 * How to get help on Discord
