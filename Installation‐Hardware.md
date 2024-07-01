@@ -20,7 +20,7 @@ An SDHC card is recommended for performance reasons. Two partitions are needed o
 For further information, please see the [GitHub page covering the SD Card prep and contents](https://github.com/shanshe/Z3660/tree/main/z3660-zturn_SD_content)
 
 ## Hard File support
-Your z3660 with zTurn supports hard disk files, which are simply a raw file that contains the equivalent of a hard disk's sectors. These files should be full RDB mode files, not single partition files, prepped and partitioned in WinUAE or other tool with HDToolBox.  ** Ensure you have the 'full RDB mode' checkbox enabled if setting up in WinUAE **    
+Your z3660 with zTurn supports hard disk files, which are simply a raw file that contains the equivalent of a hard disk's sectors. These files should be full RDB mode files, not single partition files, prepped and partitioned in WinUAE or other tool with HDToolBox.  **Ensure you have the 'full RDB mode' checkbox enabled if setting up in WinUAE**    
 
 ![image](https://github.com/shanshe/Z3660/assets/78764058/5be8321e-e372-4136-a151-0fb05bf3363d)   
 
