@@ -36,6 +36,13 @@ Reboot, go to prefs/Screenmode and you should find a load of new screenmodes sta
     * Roadshow: to automatically start the network on boot, place the file in devs:netInterfaces/.  To start manually (with AddNetInterface command), place it in sys:storage/netInterfaces/
 
 ## AHI/MHI Audio drivers
+Download and install [AHI from Aminet](https://aminet.net/package/driver/audio/ahiusr_4.18)
+
+* Copy devs/AHI contents to devs:AHI
+* copy devs/AudioModes contents to devs:AudioModes
+* copy libs/MHI contents to libs:MHI
+
+Configure using AHI within Prefs directory.
 
 ## ZTop configuration software
 ZTop (originally zztop designed for the zz9000, which explains the name) allows you to configure and diagnose many aspects of your z3660.  To install it, simply drag its icon onto a hard disk partition.  No further libraries or files are needed.
