@@ -1,0 +1,36 @@
+There are four potential areas that may need updating as the z3660 evolves.
+* Firmware, notably BOOT.BIN and z3660_scsi.device.  (You can argue this is a driver, not firmware, you're welcome to disagree)
+* Software, such as the contents of the exFAT directories, and the Z3660 Drivers provided on disk
+* CPLD, which glues everything together
+* Hardware
+
+The first two apply only to systems that are using the zTurn FPGA.
+
+Releases typically include firmware and software at a minimum.
+
+## Firmware
+Firmware can be updated in two ways: via the onboard online updater which needs an Ethernet connection and HDMI monitor connected to the zTurn, or via writing files to the SD card which necessitates the removal of the card from the z3660 zTurn.  Please remember to update the Amiga side drivers if they are provided with this release!
+
+### Online updater
+* Connect an ethernet cable and HDMI cable to your zTurn.
+* Press C on boot when prompted, then I to connect to the internet, U to upgrade, and finally R to reboot.     
+
+This pulls the latest BOOT.BIN and z3660_scsi.device from sHaNsHe's internet connected NAS.
+
+### Writing to SD card
+* Download beta files, which typically include BOOT.BIN and z3660_scsi.device
+* Remove SD card from extender.  You _are_ using an SD card extender, aren't you?!
+* Mount SD card on your PC/Mac/whatever...
+* Write BOOT.BIN to Z3660_BOOT partition
+* Write z3660_scsi.device to Z3660_DATA partition
+
+## Amiga-side Software drivers
+* Download the latest z3660 ADF
+* Install using the instructions in https://github.com/shanshe/Z3660/wiki/Installation%E2%80%90software
+* Reboot
+
+## CPLD
+To be completed
+
+## Hardware
+To be confirmed
