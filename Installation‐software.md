@@ -45,4 +45,4 @@ Download and install [AHI from Aminet](https://aminet.net/package/driver/audio/a
 Configure using AHI within Prefs directory.
 
 ## ZTop configuration software
-ZTop (originally zztop designed for the zz9000, which explains the name) allows you to configure and diagnose many aspects of your z3660.  To install it, simply drag its icon onto a hard disk partition.  No further libraries or files are needed under OS 3.2.
+ZTop (originally zztop designed for the zz9000, which explains the name) allows you to configure and diagnose many aspects of your z3660.  To install it, simply drag its icon onto a hard disk partition.  No further libraries or files are needed on OS 3.2.
