@@ -27,7 +27,18 @@ This is beta software, and as such you should not expect perfection: indeed, you
 * Check the [known issues with A3000](https://github.com/shanshe/Z3660/wiki/Known-Issues#using-with-an-amiga-3000).
 
 # z3660 Serial port for debugging
-TBD
+A USB serial port of ZTurn (the mini-USB connector close to the SD-Card) can be used to see and control some debug info.
+
+First turn the Amiga on and do not turn it off while USB is connected to the PC.
+
+Connect the USB next to the sd card to your computer.
+
+If you are using Windows it will install a COM port. You can see the number via device manager.
+
+Use a terminal app like Putty and connect via COMx (x being the port number) with speed 115200. 
+It is suggested to remove D27 on the ZTurn (close to the USB port) so you can turn off/on the Amiga without worrying about the PC connection. This will prevent powering the ZTurn and your Amiga from the PC USB port.
+
+To see a list of commands press 'H' and enter, in your terminal app. You will see commands to enable more debug info, and some other tweaks and experimental commands (I use them to debug different issues).
 
 # Other issues
 * Please get in [contact via discord!](https://discord.gg/ua4u6SzyHf)
