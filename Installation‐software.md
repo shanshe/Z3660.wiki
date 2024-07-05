@@ -11,7 +11,7 @@ There is no need to install MMULibs when using 3.2+
 An installer script is in the works to automate installing all drivers needed for the z3660. This should be available before end July.
 
 ## RTG: P96 Drivers
-Install P96 latest version (currently 3.4.1), available from [icomp.de](https://icomp.de/shop-icomp/en/shop.html#filter=*) (please note you need to have an account and log into it to have the option to buy P96).  This is a commercial product and you need to pay for it to support ongoing development.  Alternatively, you an install an old version of [Picasso96 from Aminet](https://aminet.net/package/driver/video/Picasso96)
+Install P96 latest version (currently 3.4.1), available from [icomp.de](https://icomp.de/shop-icomp/en/shop.html#filter=*) (please note you need to have an account and log into it to have the option to buy P96).  This is a commercial product and you need to pay for it to support ongoing development.  Alternatively, you can install an old version of [Picasso96 from Aminet](https://aminet.net/package/driver/video/Picasso96)
 
 During installation select any graphics card as the z3660 isn't yet listed.   
 
