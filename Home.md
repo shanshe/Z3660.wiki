@@ -15,7 +15,7 @@ This wiki is of course under constant development - please do submit your feedba
 * On board SCSI emulation / fast hard disk
 
 [Known issues](known-issues)
-* Latest Beta (1.04) issues
+* Latest Beta (1.03 beta 4) issues
 * Limited file system support for on-board SCSI emulation
 * DMA gotchas
 * Issues with Amiga 3000
