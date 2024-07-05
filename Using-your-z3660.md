@@ -9,5 +9,9 @@ You are strongly recommended to keep your z3660 up to date, with the best source
 
 
 # AmigaDOS ENV variables
-There is currently just one ENV variable used by the Network driver: Z3660_MAC.
-*Z3660_MAC should contain 16 characters that form the MAC address for the zTurn network to use
+* 1.03 beta 4 and earlier: There is currently just one ENV variable used by the Network driver: Z3660_MAC(1).
+* 1.03 beta 5 and later: The MAC address can be initialized in the z3660_cfg.txt file(2).
+
+(1)Z3660_MAC should contain 16 characters that form the MAC address for the zTurn network to use
+
+(2)MAC address in z3660cfg.txt file is defined as also 16 characters, but in six groups of two hexadecimal digits, separated by colons ':'
