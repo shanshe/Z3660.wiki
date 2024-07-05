@@ -25,7 +25,8 @@ On the 3000, the SD card is very close to the daughterboard, and either the whol
 
 
 ## I have two z3660s on my network and neither works!
-The MAC address for the z3660 is hard coded in the driver, and can be overwritten using the environment variable Z3660_MAC (on the Amiga, not the SD card).  Please change the driver MAC address of one of your z3660s!
+* 1.03 beta 4 and earlier: The MAC address for the z3660 is hard coded in the driver, and can be overwritten using the environment variable Z3660_MAC (on the Amiga, not the SD card).  Please change the driver MAC address of one of your z3660s!
+* 1.03 beta 5 and later: The MAC address can be initialized in the z3660cfg.txt file. The Amiga ENV:Z3660_MAC has been dropped.
 
 ## HDMI Screen modes with Picasso96 being recognised as 1280x720 by monitors?
 The driver and FPGA only support certain resolutions, please stick with the following ones:
