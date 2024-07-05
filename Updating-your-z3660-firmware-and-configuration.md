@@ -34,3 +34,8 @@ To be completed
 
 ## Hardware
 To be confirmed
+
+## Configuration on Boot
+1.03 beta 5 and later has a new feature: ZTop on boot (ZTop ARM version)
+* Connect an ethernet cable and HDMI cable to your zTurn.
+* Press 'Z' on boot (after power on your Amiga). You can now edit your configuration before booting your Amiga
