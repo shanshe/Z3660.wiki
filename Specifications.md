@@ -35,7 +35,8 @@ The z3660 is a high performance accelerator card for Amiga 4000 and 3000 models.
 
 ## Audio (AHI and MHI) 
 * AHI driver providing X bit audio across Y channels
-* MHI driver providing MPEG decoding for use by AmigaAMP and other players 
+* MHI driver providing MPEG decoding for use by AmigaAMP and other players
+* **Requires INT6 modification to work in Amiga 3000**
 
 ## Video (RTG)
 * HDMI output in up to 16-bit colour depth, with resolutions up to 2560x1440
