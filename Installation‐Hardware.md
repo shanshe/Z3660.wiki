@@ -15,7 +15,7 @@ Fit the FPGA, ensuring all pins are properly aligned. Optionally, fit your 68060
 ## Prepping an SD Card for the z3660
 An SDHC card is recommended for performance reasons. Two partitions are needed on a GPT prepped MicroSD: 
 * a small FAT32 partition for BOOT.BIN file that includes the FPGA bitstream, and ARM programs. As these only total around 15MB, a partition of 100MB or so is fine.
-* any size exFAT partition with config file, SCSI boot file and more - see [this GitHub directory](https://github.com/shanshe/Z3660/tree/9ce7097bebebc0ff3c5bc65b6aeabc4cfd44d1d3/z3660-zturn_SD_content/DATA%20Second%20Partition%20(exFat)).  
+* any size exFAT partition with config file, SCSI boot file and more - see [this GitHub directory](https://github.com/shanshe/Z3660/tree/main/z3660-zturn_SD_content/DATA%20Second%20Partition%20(exFat)).  
 
 For further information, please see the [GitHub page covering the SD Card prep and contents](https://github.com/shanshe/Z3660/tree/main/z3660-zturn_SD_content)
 
