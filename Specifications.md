@@ -19,7 +19,7 @@ The z3660 is a high performance accelerator card for Amiga 4000 and 3000 models.
 
 ## Requirements
 * An A4000, 4000T, 3000 or 3000T.
-* 68060 and/or zTurn FPGA  model MYS-7Z020-V2 from [mouser](https://www.mouser.com/c/?q=MYS-7Z020-V2-0E1D-766-C) (C or C-S. C-S has restriction on EU - UK)
+* 68060 and/or zTurn FPGA  model MYS-7Z020-V2 from [mouser](https://www.mouser.com/c/?q=MYS-7Z020-V2-0E1D-766-C) (C or C-S. C-S has restrictions on EU - UK)
 * Recommended: Kickstart 3.2.2
 
 ## CPU Support
