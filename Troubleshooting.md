@@ -36,9 +36,9 @@ Connect the USB next to the sd card to your computer.
 If you are using Windows it will install a COM port. You can see the number via device manager.
 
 Use a terminal app like Putty and connect via COMx (x being the port number) with speed 115200. 
-It is suggested to remove D27 on the ZTurn (close to the USB port) so you can turn off/on the Amiga without worrying about the PC connection. This will prevent powering the ZTurn and your Amiga from the PC USB port.
 
 To see a list of commands press 'H' and enter, in your terminal app. You will see commands to enable more debug info, and some other tweaks and experimental commands (I use them to debug different issues).
+* **It is suggested to remove D27** on the ZTurn (close to the USB port) so you can turn off/on the Amiga without worrying about the PC connection. This will prevent powering the ZTurn and your Amiga from the PC USB port.
 
 # Other issues
 * Please get in [contact via discord!](https://discord.gg/ua4u6SzyHf)
