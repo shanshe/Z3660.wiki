@@ -13,7 +13,7 @@ Firmware can be updated in two ways: via the onboard online updater which needs 
 
 ### Online updater
 * Connect an ethernet cable and HDMI cable to your zTurn.
-* Press C on boot when prompted, then I to connect to the internet, U to upgrade, and finally R to reboot.     
+* Press 'C' on boot when prompted, then 'I' to connect to the internet, 'U' to upgrade, and finally 'R' to reboot.     
 
 This pulls the latest BOOT.BIN and z3660_scsi.device from sHaNsHe's internet connected NAS.
 
