@@ -18,7 +18,7 @@ During installation select any graphics card as the z3660 isn't yet listed.
 Following installation:
 * copy libs/picasso96/z3660.card to your libs:picasso96 directory
 * copy devs/monitors/z3660 and z3660.info to devs:monitors
-* (optionally) copy devs/p96-z3660-hdmi to devs:
+* (optionally) copy devs/p96-z3660-hdmi (currently found on [this discord post](https://discord.com/channels/1188776826257023068/1237323562986111059/1261328312416993322)) to devs:
    * click on your hard disk devs:monitors/z3660 icon and use right mouse button to select "info" (or press Right Amiga-I key)
    * select 'icon' tab
    * find the line saying settingsfile=devs:p96settings and change it to settingsfile=devs:p96-z3660-hdmi
