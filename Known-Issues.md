@@ -8,7 +8,7 @@ The zTurn uses an interrupt to signal when CPU attention is needed for either th
 
 The INT6 line has been chosen for both networking and audio, and this signal is missing from the Amiga 3000 CPU connector (fast slot). This means that audio and networking will not work correctly, with network timing out and audio simply stopping.
 
-The fix is to make a connection from the _INT6 pin on either the CPU slot or the zTurn's KEL connector (main connector to the motherboard) to somewhere that has _INT6 on the motherboard, which can be found handily on U300 (odd CIA) pin 21, or the daughterboard.
+The fix is to make a connection from the _INT6 pin on either the CPU slot or the zTurn's KEL connector (main connector to the motherboard) to somewhere that has _INT6 on the motherboard, which can be found handily on U300 (even CIA) pin 21, or the daughterboard.
 
 Solder a wire to the pin on the foremost row of the KEL, 11 from the left. This is to the right of the text A2. Ensure there's no shorts. Tack the wire down with glue as appropriate. Connect to Pin 21 (top right) of U300.
 
