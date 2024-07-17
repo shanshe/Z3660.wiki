@@ -16,14 +16,18 @@ The 'hacky' way:
 Solder a wire to the top of the pin on the foremost row of the KEL, 11 from the left. This is to the right of the text A2. Ensure there's no shorts. Tack the wire down with glue as appropriate. Connect to Pin 21 (top right pin) of U300.
 
 The 'right' way:
-Remove your motherboard, and make connections on the CPU connector for both _INT2, and _INT6. 
+Remove your motherboard, and make connections on the CPU connector for both _INT2, and _INT6. Pictures here have been taken from John Hertell's ReAmiga3000 Sprint Layout file - thanks John!
 Reference for the motherboard: this is the BOTTOM SIDE!
 ![image](https://github.com/user-attachments/assets/ceead45a-aef6-4c85-ace1-ff08b63d1224)
 
-You can find _INT2 and _INT6 in 2 places: either under the connector for the expansion bus daughter card, or under the Odd and Even CIAs as pictured below: again, viewed from the BOTTOM SIDE
+You can source _INT2 and _INT6 from 2 different places: 
+* under the connector for the expansion bus daughter card: viewed from the BOTTOM SIDE of the motherboard
+![image](https://github.com/user-attachments/assets/efdb4a75-809e-4ef0-909f-551ac05be533)
+
+* under the Odd and Even CIAs as pictured below: again, viewed from the BOTTOM SIDE of the motherboard
 ![image](https://github.com/user-attachments/assets/3fef0f2c-b19d-463f-90c1-e5ee9ae8aa3c)
 
-
+Securely connect these points with a soldered and well attached wire.  _INT2 to _INT2, _INT6 to _INT6 for clarity!  Ensure there's no possibility of the wire moving and connecting with or being pierced by other solder points!
 
 
 ### Onboard SCSI: only working with real 68060
