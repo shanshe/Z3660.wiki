@@ -10,7 +10,21 @@ The INT6 line has been chosen for both networking and audio, and this signal is 
 
 The fix is to make a connection from the _INT6 pin on either the CPU slot or the zTurn's KEL connector (main connector to the motherboard) to somewhere that has _INT6 on the motherboard, which can be found handily on U300 (even CIA) pin 21, or the daughterboard.
 
-Solder a wire to the pin on the foremost row of the KEL, 11 from the left. This is to the right of the text A2. Ensure there's no shorts. Tack the wire down with glue as appropriate. Connect to Pin 21 (top right) of U300.
+Note that you do NOT need to connect _INT2 for anything to work on the z3660, however if you ever plan to use a vintage accelerator with onboard SCSI (eg CyberStorm) then you will need _INT2 too.   
+
+The 'hacky' way:
+Solder a wire to the top of the pin on the foremost row of the KEL, 11 from the left. This is to the right of the text A2. Ensure there's no shorts. Tack the wire down with glue as appropriate. Connect to Pin 21 (top right pin) of U300.
+
+The 'right' way:
+Remove your motherboard, and make connections on the CPU connector for both _INT2, and _INT6. 
+Reference for the motherboard: this is the BOTTOM SIDE!
+![image](https://github.com/user-attachments/assets/ceead45a-aef6-4c85-ace1-ff08b63d1224)
+
+You can find _INT2 and _INT6 in 2 places: either under the connector for the expansion bus daughter card, or under the Odd and Even CIAs as pictured below: again, viewed from the BOTTOM SIDE
+![image](https://github.com/user-attachments/assets/3fef0f2c-b19d-463f-90c1-e5ee9ae8aa3c)
+
+
+
 
 ### Onboard SCSI: only working with real 68060
 The onboard SCSI at time of writing (1.03 beta 4) only works when a real 68060 is in use, otherwise the machine hangs.
@@ -43,4 +57,4 @@ The driver and FPGA only support certain resolutions, please stick with the foll
 * 1920 x 1080
 * 2560 x 1440
 
-A monitor file has been created and will be provided hopefully with the next beta.
+A monitor file has been created and is now included in the P96 drivers distribution.
