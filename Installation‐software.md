@@ -28,10 +28,10 @@ Reboot, go to prefs/Screenmode and you should find a load of new screenmodes sta
 
 
 ## Network: Sana-II drivers
-* Copy devs/networks/z3660net.device to devs:networks/  
+* Copy devs/networks/Z3660Net.device to devs:networks/  
 * Add a network interface as described by your TCP/IP stack.
     * Roadshow: create a file called z3660 with the following basic contents:
-        `device=z3660net.device`
+        `device=Z3660Net.device` (Note: Device driver name is case sensitive. It has to match the file name on the disk.)
         `configure=dhcp`
     * Roadshow: to automatically start the network on boot, place the file in devs:netInterfaces/.  To start manually (with AddNetInterface command), place it in sys:storage/netInterfaces/
 
