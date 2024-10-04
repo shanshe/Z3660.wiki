@@ -30,7 +30,8 @@ This pulls the latest BOOT.BIN and z3660_scsi.device from sHaNsHe's internet con
 * Reboot
 
 ## CPLD
-To be completed
+* A new tiny board for v021x board versions has been released (z3660-board/Z3660_CPLD_prog) to program the Z3660 CPLD from the ARM (press 'C' on boot after power on your Amiga).
+* The new board version v0.22 and above include the programmer inside of the Z3660 PCB.
 
 ## Hardware
 To be confirmed
