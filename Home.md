@@ -35,7 +35,7 @@ This wiki is of course under constant development - please do submit your feedba
 * SCSI emulation / Disk images on SD card
 
 
-[Installation: Software](installation-software)
+[Installation: Software](https://github.com/shanshe/Z3660/wiki/Installation%E2%80%90software#network-sana-ii-drivers)
 * CPU support in the OS
 * Graphics: RTG with Picasso96
 * Networking
