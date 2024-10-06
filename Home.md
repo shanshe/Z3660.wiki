@@ -51,7 +51,7 @@ This wiki is of course under constant development - please do submit your feedba
 * Using RTG with Picasso96: screen modes & mode promotion
 * Using AHI
 
-[Updating releases](https://github.com/shanshe/Z3660/wiki/Updating-your-z3660)
+[Updating releases](https://github.com/shanshe/Z3660/wiki/Updating-your-z3660-firmware-and-configuration)
 * Firmware releases
 * CPLD releases
 
