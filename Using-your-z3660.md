@@ -21,3 +21,8 @@ You are strongly recommended to keep your z3660 up to date, with the best source
 (1)Z3660_MAC should contain 16 characters that form the MAC address for the zTurn network to use
 
 (2)MAC address in z3660cfg.txt file is defined as also 16 characters, but in six groups of two hexadecimal digits, separated by colons ':'
+
+
+# Configuration Presets
+* 1.03 beta 11 and later: the configuration of the z3660 was based on the z3660cdf.txt and some env files on SD.
+<br><t>Those env files will be automatically deleted with 1.03 beta 11 and later. With the ARM's ZTop app ('Z' after power on your Amiga), you can set up to 8 different presets. Every preset will store all config parameters, so it will be easy to change between different configurations.
