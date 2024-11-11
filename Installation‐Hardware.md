@@ -19,20 +19,20 @@ An SDHC card is recommended for performance reasons. Two partitions are needed o
 
 For further information, please see the [GitHub page covering the SD Card prep and contents](https://github.com/shanshe/Z3660/tree/main/z3660-zturn_SD_content)
 
-**Instructions to create the partitions under Windows**
-Insert SD card
-Start Admin Command Prompt
-Run diskpart and enter the following commands
+**Instructions to create the partitions under Windows**  
+Insert SD card  
+Start Admin Command Prompt  
+Run diskpart and enter the following commands  
 
-list disk
-select disk X     ### X=disk number for the SD card ###
-clean
-create part pri size=100
-format fs=fat32 label=Z3660-BOOT quick
-create part pri
-format fs=exfat label=Z3660-DATA quick
-assign
-exit
+list disk  
+select disk X     ### X=disk number for the SD card ###  
+clean  
+create part pri size=100  
+format fs=fat32 label=Z3660-BOOT quick  
+create part pri  
+format fs=exfat label=Z3660-DATA quick  
+assign  
+exit  
 
 ## Hard File support
 Your z3660 with zTurn supports hard disk files, which are simply a raw file that contains the equivalent of a hard disk's sectors. These files should be full RDB mode files, not single partition files, prepped and partitioned in WinUAE or other tool with HDToolBox.  **Ensure you have the 'full RDB mode' checkbox enabled if setting up in WinUAE**    
