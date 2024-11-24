@@ -33,6 +33,25 @@ create part pri
 format fs=exfat label=Z3660-DATA quick  
 assign  
 exit  
+<br>
+** Advanced SD Card use. New after version 1.03 beta 15 **  
+There is a new way to prepare and use the SD Card. It covers 0x76 type partitions and mixed MBR+RDB partitions to be used in emu68, winUAE and z3660, so you can use the very same SD in all this systems.  
+You can follow this instructions to make this SD: (thanks to @Crumb at Discord channel)  
+
+Creating a hybrid MBR+RDB SDHC card. The steps were:  
+ * create 3 MBR partitions: first partition space will be used for native amiga rdb partitions space so make It big. second one must be fat32 and small (e.g. 200MB), It will store z3660 boot.bin (and emu68k files). The third one will keep z3660 data partition (config, hardfiles...)  
+ * delete de first one (It Will be the space used by our amiga partitions)  
+ * download from aminet hdinsttools  
+  
+On Amiga side:  
+ * set RDBLOW=2 in hdinsttools tooltypes  
+ * create a bootable WB partition at the beginning (I would create a second one with lower priority as a system backup, work partitions...).  
+ * create a work partition or the ones you want but remember to avoid reaching the point where the mbr partitions begin, so leave space at the end (the fat32 size + data partition size and some megabytes as safety net) for example 250MB.  
+ * remember that hdinsttools adds some zeros at the end of maxtransfer so remember to change maxtransfer with hdtoolbox if you plan to share the sdcard with other amigas.  
+ * format the WB partition and install your favourite OS  
+ * NEW Add sd.unit0=rw to emu68 as parameter to be able to write  
+  
+Enjoy :-)  
 
 ## Hard File support
 Your z3660 with zTurn supports hard disk files, which are simply a raw file that contains the equivalent of a hard disk's sectors. These files should be full RDB mode files, not single partition files, prepped and partitioned in WinUAE or other tool with HDToolBox.  **Ensure you have the 'full RDB mode' checkbox enabled if setting up in WinUAE**    
