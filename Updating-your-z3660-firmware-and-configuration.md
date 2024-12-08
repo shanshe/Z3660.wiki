@@ -32,7 +32,7 @@ This pulls the latest BOOT.BIN and z3660_scsi.device from sHaNsHe's internet con
 ## CPLD
 * The new board version v0.22 and above include the programmer in the Z3660 PCB.
 * A new tiny board, for Z3660 v0.21x board versions, has been released (z3660-board/Z3660_CPLD_prog) to program the Z3660 CPLD from the ARM (press 'C' on boot after power on your Amiga).
-* Remove the jumpers JP1 and JP2 on the ZTurn which are located in between the ethernet port of the ZTurn and JTAG port of the Z3660.
+* Remove the jumpers JP1 and JP2 on the zTurn which are located in between the ethernet port of the zTurn and JTAG port of the Z3660.
 ![20241004_165417731_iOS](https://github.com/user-attachments/assets/333b4571-ddf3-4097-915b-2aa158e2436c)
 * Install the programming board with the white connector going over the 4 pins of JP1 and JP2. The 14 pin connector on the bottom of the programming board will fit into the JTAG header of the Z3660.
 ![20241017_222516172_iOS](https://github.com/user-attachments/assets/5ce1c8d6-df60-4f31-a6d1-94e50e079129)
