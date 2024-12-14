@@ -25,7 +25,7 @@ Start Admin Command Prompt
 Run diskpart and enter the following commands  
 
 list disk  
-select disk X         _(X=disk number for the SD card)_
+select disk X         _(X=disk number for the SD card)_  
 clean  
 create part pri size=100  
 format fs=fat32 label=Z3660-BOOT quick  
