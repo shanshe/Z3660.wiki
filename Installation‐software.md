@@ -5,7 +5,7 @@ The latest support disk can be found [on GitHub](https://github.com/shanshe/Z366
 
 ## CPU Support libraries
 OS 3.2 comes with generic 060 and 040 libraries.  These should be used, simply install them from the support disks.
-There is no need to install MMULibs when using 3.2+
+There is no need to install MMULibs when using 3.2+ (but still 680x0 libraries are needed).
 
 ## Automatic installation
 An installer script is in the works to automate installing all drivers needed for the z3660. This should be available before end July.
