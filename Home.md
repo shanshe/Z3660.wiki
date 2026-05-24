@@ -13,6 +13,7 @@ This wiki is of course under constant development - please do submit your feedba
 * CPU support
 * Networking, Audio (AHI) and Video (RTG)
 * On board SCSI emulation / fast hard disk
+* USB (OTG) support
 
 [Known issues](known-issues)
 * Latest Beta (1.03 beta 4) issues
