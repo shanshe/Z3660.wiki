@@ -50,3 +50,12 @@ The z3660 is a high performance accelerator card for Amiga 4000 and 3000 models.
 * Support for up to 6 disks
 * Speeds of >15MB/second
 * Supports PFS3 and FFS, with further support being planned
+<br>
+Note: The USB closest to the SD is the debug USB. The USB furthest from the SD is the OTG USB. They are mini-USB type connectors.
+<img width="303" height="415" alt="image" src="https://github.com/user-attachments/assets/6db5b6d2-17f8-405c-a77d-5c683ba7abcb" />
+<br>
+What I use are these types of adapters, forming a chain: (left hand 90 degrees mini-USB male to mini-USB female, mini-USB to USB-A OTG, and USB-A extender)<br>
+<img width="150" height="207" alt="image" src="https://github.com/user-attachments/assets/baadbfb2-abc8-4b49-b415-13504e540c70" />
+<img width="312" height="195" alt="image" src="https://github.com/user-attachments/assets/9564ab57-225a-43a6-95a9-880b3565421b" />
+<img width="312" height="227" alt="image" src="https://github.com/user-attachments/assets/9ad5f032-c716-4a77-8183-acc2053b548c" />
+
