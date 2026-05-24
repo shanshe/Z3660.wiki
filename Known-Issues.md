@@ -47,6 +47,7 @@ On the 3000, the SD card is very close to the daughterboard, and either the whol
 * 1.03 beta 5 and later: The MAC address can be initialized in the z3660cfg.txt file. The Amiga ENV:Z3660_MAC has been dropped.
 
 ## HDMI Screen modes with Picasso96 being recognised as 1280x720 by monitors?
+* 1.03 beta 18 and earlier:
 The driver and FPGA only support certain resolutions, please stick with the following ones:
 * 640 x 400
 * 640 x 480
@@ -61,4 +62,8 @@ The driver and FPGA only support certain resolutions, please stick with the foll
 * 1920 x 1080
 * 2560 x 1440
 
+* 1.03 beta 19 and later:
+The driver and FPGA now support any resolution, you can modify the video mode in P96Prefs.
+
+<br>
 A monitor file has been created and is now included in the P96 drivers distribution.
