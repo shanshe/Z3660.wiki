@@ -49,18 +49,18 @@ On the 3000, the SD card is very close to the daughterboard, and either the whol
 ## HDMI Screen modes with Picasso96 being recognised as 1280x720 by monitors?
 * 1.03 beta 18 and earlier:
 The driver and FPGA only support certain resolutions, please stick with the following ones:
-* 640 x 400
-* 640 x 480
-* 640 x 512
-* 720 x 480
-* 720 x 576
-* 800 x 600
-* 1024 x 768
-* 1280 x 720
-* 1280 x 1024
-* 1600 x 1200
-* 1920 x 1080
-* 2560 x 1440
+** 640 x 400
+** 640 x 480
+** 640 x 512
+** 720 x 480
+** 720 x 576
+** 800 x 600
+** 1024 x 768
+** 1280 x 720
+** 1280 x 1024
+** 1600 x 1200
+** 1920 x 1080
+** 2560 x 1440
 
 * 1.03 beta 19 and later:
 The driver and FPGA now support any resolution, you can modify the video mode in P96Prefs.
